@@ -23,3 +23,4 @@ of about 420,000 labelled sentences.
 
 ## Tech stack
 Python, scikit-learn, XGBoost, VADER, pandas, matplotlib, seaborn
+<img width="790" height="742" alt="Screenshot 2026-12-13 215936" src="https://github.com/user-attachments/assets/0733545c-bfc2-4527-ad18-4b06aa4dfb76" />
